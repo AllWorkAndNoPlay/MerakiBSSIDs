@@ -1,3 +1,6 @@
+Python script to export BSSIDs to CSV, often used as a precursor to e911 network discovery. 
+Suggest using tags in meraki to label APs with the exact "Building Name" & "Location Name" you want to use before using export script.
+
 Setup Requires Python & Github to be installed
 
 Setup / Run:
