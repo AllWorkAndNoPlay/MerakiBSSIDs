@@ -2,7 +2,7 @@ Setup Requires Python & Github to be installed
 
 Setup / Run:
 1. gh repo clone AllWorkAndNoPlay/MerakiBSSIDs
-2. cd merakiBSSID
+2. cd MerakiBSSIDs
 3. python3 -m venv .venv
 4. source .venv/bin/activate
 5. pip install meraki
